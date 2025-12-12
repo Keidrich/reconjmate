@@ -1,0 +1,330 @@
+@import url("https://fonts.cdnfonts.com/css/barlow");
+
+input {
+  border: 0;
+  outline: 0;
+}
+input:focus {
+  outline: none !important;
+}
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+::-webkit-scrollbar {
+  width: 0.3vw;
+  background-color: #222222;
+  padding-right: 0.35vw;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(217, 217, 217, 0.55);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(217, 217, 217, 0.75);
+}
+
+.typesscroll::-webkit-scrollbar {
+  width: 0.15vw;
+  height: 0.2vw;
+  border-radius: 0.932px;
+  background-color: #222222;
+}
+
+.typesscroll::-webkit-scrollbar-thumb {
+  border-radius: 0.932px;
+  background: rgba(217, 217, 217, 0.55);
+}
+
+.typesscroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(217, 217, 217, 0.75);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  user-select: none;
+}
+
+body {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+  background-size: cover;
+  overflow: hidden;
+}
+
+.ShopScreen {
+  position: absolute;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.marketlabel {
+  color: #fff;
+  font-family: Oswald;
+  font-size: 1.875vw;
+  font-style: normal;
+  font-weight: 700;
+  text-align: start;
+}
+
+.moneytext {
+  color: #dddddd;
+  text-align: right;
+  font-family: Oswald;
+  font-size: 1.1rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 95%; /* 20.914px */
+  text-align: start;
+}
+
+.typetext {
+  color: rgba(255, 255, 255, 0.7);
+  background: rgba(217, 217, 217, 0.05);
+  text-align: center;
+  font-family: Oswald;
+  border-radius: 0.312vw;
+  font-size: 0.85vw;
+  font-style: normal;
+  font-weight: 500;
+  text-align: center;
+}
+
+.typetext:hover {
+  cursor: pointer;
+  background: #449abe;
+}
+
+.typetext.active {
+  background: #449abe;
+}
+
+.input-search {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  background-color: transparent;
+  width: 89%;
+  height: 100%;
+  color: rgba(255, 255, 255, 0.42);
+  font-family: Oswald;
+  font-size: 0.8vw;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 90%; /* 19.8px */
+}
+
+.uruntext {
+  color: #fff;
+  text-align: center;
+  font-family: Oswald;
+  font-size: 0.7vw;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 90%; /* 18px */
+}
+
+.addbaskettext {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: #449abe;
+  color: rgb(197, 197, 197);
+  border-bottom-left-radius: 0.312vw;
+  border-bottom-right-radius: 0.312vw;
+  text-align: center;
+  font-family: Oswald;
+  font-size: 0.85vw;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 90%; /* 14.4px */
+}
+
+.addbaskettext:hover {
+  cursor: pointer;
+  background: #66b1da;
+}
+
+.pricetext {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom-left-radius: 0.312vw;
+  border-bottom-right-radius: 0.312vw;
+  color: rgba(0, 0, 0, 0.54);
+  text-align: center;
+  font-family: Oswald;
+  font-size: 0.833vw;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 90%; /* 14.4px */
+}
+
+.baskettextadded {
+  text-align: center;
+  font-family: Oswald;
+  font-size: 0.7vw;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 90%; /* 14.4px */
+}
+
+/* .addbaskettext:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+}
+
+.pricetext:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+    display: none;
+} */
+
+.baskettext {
+  color: rgba(255, 255, 255, 0.6);
+  font-family: Oswald;
+  font-size: 0.75vw;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 90%; /* 16.2px */
+}
+
+.input-basket {
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  background-color: transparent;
+  width: 89%;
+  height: 100%;
+  color: rgba(255, 255, 255, 0.6);
+  text-align: center;
+  font-family: Oswald;
+  font-size: 0.75vw;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 90%; /* 21.6px */
+}
+
+.piecetext {
+  color: rgba(255, 255, 255, 0.6);
+  font-family: Oswald;
+  font-size: 0.938vw;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 90%; /* 16.2px */
+}
+
+.totaltext {
+  color: rgba(255, 255, 255, 0.6);
+  font-family: Oswald;
+  font-size: 1.042vw;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 90%; /* 18px */
+}
+
+.paytext {
+  color: rgba(0, 0, 0, 0.54);
+  text-align: center;
+  font-family: Oswald;
+  font-size: 0.85vw;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 90%; /* 16.2px */
+  border-radius: 0.312vw;
+  background: #449abe;
+}
+
+.paytext:hover {
+  cursor: pointer;
+  background: #60bde6;
+}
+
+.carttext {
+  color: #fff;
+  text-align: right;
+  font-family: Oswald;
+  font-size: 1.875vw;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+
+.touch:hover {
+  cursor: pointer;
+}
+
+@keyframes menuAnimation {
+  0% {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes menuAnimationTers {
+  0% {
+    opacity: 0;
+    transform: translateY(-10);
+  }
+
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(3%);
+  }
+}
+
+@keyframes buttonAnimation {
+  0% {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.container:hover {
+  cursor: pointer;
+}
+
+.container:hover .pricetext {
+  display: none;
+  cursor: pointer;
+}
+
+.container:hover .addbaskettext {
+  display: flex;
+  color: black;
+}
+
+.price-bar {
+  font-family: Oswald;
+}

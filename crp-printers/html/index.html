@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkmate Printer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@200..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.11.2/css/all.css"
+    />
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+    <!-- JQuery -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.2/animate.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="document-container">
+        <img class="document-image" src="" />
+      </div>
+
+      <div class="printer-container">
+        <div class="printer-header">
+          <img class="header-icon" src="./chess.svg" />
+          <h2 class="header-title">Printer</h2>
+        </div>
+
+        <input
+          type="text"
+          class="printer-input"
+          placeholder="URL of the document (PNG)"
+          required
+        />
+
+        <div class="printer-accept">Print</div>
+        <div class="printer-decline">Cancel</div>
+      </div>
+    </div>
+    <script src="./app.js"></script>
+  </body>
+</html>

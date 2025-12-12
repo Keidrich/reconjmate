@@ -1,0 +1,17 @@
+ANIMATIONS = {
+	legs = {animDict = 'rcmextreme3', animName = 'idle', flag = 1, duration = 1500},
+	shirt = {animDict = 'missmic4', animName = 'michael_tux_fidget', flag = 16, duration = 1500},
+	jacket = {animDict = 'missmic4', animName = 'michael_tux_fidget', flag = 16, duration = 1500},
+	shoes = {animDict = 'random@domestic', animName = 'pickup_low', flag = 16, duration = 1500},
+	bag = {animDict = 'missmic4', animName = 'michael_tux_fidget', flag = 16, duration = 1500},
+	vest = {animDict = 'missmic4', animName = 'michael_tux_fidget', flag = 16, duration = 1500},
+	mask = {animDict = 'missminuteman_1ig_2', animName = 'tasered_2', flag = 16, duration = 1500},
+	neck = {animDict = 'clothingtie', animName = 'try_tie_positive_a', flag = 16, duration = 1500},
+	hat = {animDict = 'missminuteman_1ig_2', animName = 'tasered_2', flag = 16, duration = 1500},
+	glasses = {animDict = 'missminuteman_1ig_2', animName = 'tasered_2', flag = 16, duration = 1500},
+	ear = {animDict = 'missminuteman_1ig_2', animName = 'tasered_2', flag = 16, duration = 1500},
+	watch = {animDict = 'missmic4', animName = 'michael_tux_fidget', flag = 16, duration = 750},
+	bracelet = {animDict = 'missmic4', animName = 'michael_tux_fidget', flag = 16, duration = 750},
+	hairs = {animDict = 'missminuteman_1ig_2', animName = 'tasered_2', flag = 16, duration = 1500},
+	decals = {animDict = 'missmic4', animName = 'michael_tux_fidget', flag = 16, duration = 750},
+}

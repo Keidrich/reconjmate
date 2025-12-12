@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<timecycle_modifier_data version="1.000000">
+	<modifier name="k4mb1_int_art" numMods="27" userFlags="0">
+		<light_artificial_int_down_col_r>0.976 1.000</light_artificial_int_down_col_r>
+		<light_artificial_int_down_col_g>0.702 1.000</light_artificial_int_down_col_g>
+		<light_artificial_int_down_col_b>0.478 1.000</light_artificial_int_down_col_b>
+		<light_artificial_int_down_intensity>1.000 0.000</light_artificial_int_down_intensity>
+		<light_artificial_int_up_col_r>0.976 1.000</light_artificial_int_up_col_r>
+		<light_artificial_int_up_col_g>0.824 1.000</light_artificial_int_up_col_g>
+		<light_artificial_int_up_col_b>0.643 1.000</light_artificial_int_up_col_b>
+		<light_artificial_int_up_intensity>0.300 0.000</light_artificial_int_up_intensity>
+		<ssao_inten>4.000 0.000</ssao_inten>
+		<postfx_bright_pass_thresh>0.700 0.000</postfx_bright_pass_thresh>
+		<postfx_intensity_bloom>1.000 0.000</postfx_intensity_bloom>
+		<dir_shadow_num_cascades>3.000 0.000</dir_shadow_num_cascades>
+		<dir_shadow_distance_multiplier>0.330 0.000</dir_shadow_distance_multiplier>
+		<fog_start>100.000 100.000</fog_start>
+		<reflection_lod_range_start>-1.000 0.000</reflection_lod_range_start>
+		<reflection_lod_range_end>-1.000 0.000</reflection_lod_range_end>
+		<reflection_slod_range_start>-1.000 0.000</reflection_slod_range_start>
+		<reflection_slod_range_end>-1.000 0.000</reflection_slod_range_end>
+		<reflection_tweak_interior_amb>6.000 0.000</reflection_tweak_interior_amb>
+		<reflection_tweak_emissive>64.000 0.000</reflection_tweak_emissive>
+		<reflection_tweak_directional>0.000 0.000</reflection_tweak_directional>
+		<far_clip>500.000 500.000</far_clip>
+		<natural_ambient_multiplier>0.100 0.000</natural_ambient_multiplier>
+		<artificial_int_ambient_multiplier>0.703 0.000</artificial_int_ambient_multiplier>
+		<no_gpu_fx>1.000 0.000</no_gpu_fx>
+		<no_rain>1.000 0.000</no_rain>
+		<no_rain_ripples>1.000 0.000</no_rain_ripples>
+	</modifier>
+</timecycle_modifier_data>

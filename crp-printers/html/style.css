@@ -1,0 +1,144 @@
+@import url("https://fonts.googleapis.com/css?family=Lato&display=swap");
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  height: 100vh;
+  font-family: "Lato", sans-serif;
+}
+
+.document-container {
+  display: none;
+  position: absolute;
+  width: 55vh;
+  height: 85vh;
+  margin: 0 auto;
+  left: 0;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.document-container > img {
+  position: absolute;
+  max-width: 100%;
+  max-height: 100%;
+  top: 0;
+  left: 0;
+}
+
+.printer-container {
+  display: none;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 65vh;
+  height: 45vh;
+  background-color: rgb(116, 116, 116);
+  margin: 0 auto;
+  left: 0;
+  right: 0;
+  border-radius: 1vh;
+  overflow: hidden;
+}
+
+.printer-header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5vh;
+  background-color: rgb(43, 43, 43);
+}
+
+.header-icon {
+  width: 3.5vh;
+  margin: 0.75vh;
+  color: rgb(51, 103, 199);
+}
+
+.header-title {
+  line-height: 5vh;
+  color: #dbdbdb;
+  font-family: "Oswald";
+  font-size: 2.5vh;
+}
+
+.printer-input {
+  position: absolute;
+  margin: 0 auto;
+  left: 0;
+  right: 0;
+  top: 40%;
+  transform: translateY(-50%);
+  width: 40vh;
+  height: 4.5vh;
+  background-color: rgb(43, 43, 43);
+  border-radius: 1.5vh;
+  outline: none;
+  border: none;
+  color: white;
+  text-align: center;
+  font-family: "Oswald", sans-serif;
+  transition: 0.2s ease-in-out;
+  border-bottom: 0.4vh solid rgba(0, 128, 0, 0);
+}
+
+.printer-input:focus {
+  border-radius: 1.5vh 1.5vh 0 0;
+  border-bottom: 0.4vh solid #449abe;
+}
+
+.printer-input:valid {
+  border-radius: 1.5vh 1.5vh 0 0;
+  border-bottom: 0.4vh solid green;
+}
+
+.printer-accept {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 18vh;
+  height: 7vh;
+  border-radius: 1.5vh;
+  background-color: rgb(43, 43, 43);
+  margin: 5vh;
+  left: 10%;
+  color: #dbdbdb;
+  text-align: center;
+  line-height: 7vh;
+  font-family: "Oswald";
+}
+
+.printer-hover {
+  background-color: #449abe;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}
+
+.printer-decline {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 18vh;
+  height: 7vh;
+  border-radius: 1.5vh;
+  background-color: rgb(43, 43, 43);
+  margin: 5vh;
+  right: 10%;
+  color: #dbdbdb;
+  text-align: center;
+  line-height: 7vh;
+  font-family: "Oswald";
+}
+
+.printer-hover-decline {
+  background-color: #b33a3a;
+  cursor: pointer;
+  transition: 0.2s ease-in-out;
+}

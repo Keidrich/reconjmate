@@ -1,0 +1,23 @@
+{
+    "no_keys": "¡No tienes llaves!",
+    "interact": "Interactuar",
+    "shutter_on_cooldown": "No tan rapido, espera un poco entre la Apertura/Cierre.",
+    "using_remote_keys": "Abriendo Remotamente",
+    "no_battery_Title": "¡Sin Pilas!",
+    "no_battery_Desc": "Parece se acabaron las pilas de tu mando.",
+    "cant_open_inside_Title": "¡Acción Imposible!",
+    "cant_open_inside_Desc": "No puedes abrir con las llaves desde dentro. Dirigete al panel de control",
+    "searching_keys": "Comprobando llaves",
+    "opening_shop": "Abriendo Negocio",
+    "closing_shop": "Cerrando Negocio",
+    "door_too_far": "Estás muy lejos de la puerta.",
+    "open_shop_label": "Abrir Negocio",
+    "close_shop_label": "Cerrar Negocio",
+    "keypad_title": "Panel de Control",
+    "keypad_global": "Control Global",
+    "keypad_openall": "Cerrar todos los Shutters",
+    "keypad_closeall": "Abrir todos los Shutters",
+    "keypad_open_shutter": "Abrir",
+    "keypad_close_shutter": "Cerrar",
+    "lockpick": "Forzar Puerta"
+}

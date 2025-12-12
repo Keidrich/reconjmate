@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CMapParentTxds>
+	<txdRelationships>
+		<Item>
+			<parent>osc_4txrs_grvst_houses_2</parent>
+			<child>osc_4txrs_grvst_houses</child>
+		</Item>
+		<Item>
+			<parent>osc_4txrs_grvst_houses_3</parent>
+			<child>osc_4txrs_grvst_houses_2</child>
+		</Item>
+		<Item>
+			<parent>osc_4txrs_grnd_2</parent>
+			<child>osc_4txrs_grnd</child>
+		</Item>
+		<Item>
+			<parent>osc_4txrs_grnd_3</parent>
+			<child>osc_4txrs_grnd_2</child>
+		</Item>
+		<Item>
+			<parent>osc_4txrs_lbrkln_2</parent>
+			<child>osc_4txrs_lbrkln</child>
+		</Item>
+		<Item>
+			<parent>osc_4txrs_lbrkln_3</parent>
+			<child>osc_4txrs_lbrkln_2</child>
+		</Item>
+		<Item>
+			<parent>grvbrkln_decals_2</parent>
+			<child>grvbrkln_decals</child>
+		</Item>
+		<Item>
+			<parent>osc_4txrs_fakeints_2</parent>
+			<child>osc_4txrs_fakeints</child>
+		</Item>
+		<Item>
+			<parent>osc_lbrkln_general_windoors_2</parent>
+			<child>osc_lbrkln_general_windoors</child>
+		</Item>
+	</txdRelationships>
+</CMapParentTxds>

@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    margin: 0;
+    font-family: "Bebas Neue", serif;
+    color: #fff;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+#controls-container {
+    transition: opacity 0.5s ease;
+    opacity: 0;
+    display: none;
+}
+
+#controls-container.show {
+    opacity: 1;
+    display: flex;
+}
+
+#controls-container.hide {
+    opacity: 0;
+    display: flex;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    background-color: #000000cb;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5),
+        0 1px 3px rgba(0, 0, 0, 0.3);
+    border-radius: 8px;
+    margin: 20px auto;
+    text-align: center;
+    margin-top: auto;
+    padding: 0 10px;
+}
+
+.menu div {
+    display: flex;
+    flex-direction: row;  /* Cambiar a fila */
+    align-items: center;  /* Alinea verticalmente los elementos */
+    margin: 6px 6px;
+}
+
+.menu button {
+    background-color: #fff;
+    color: #000;
+    border: none;
+    padding: 4px 5px;
+    margin-right: 10px;  /* Espacio entre el botón y el texto */
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 8px 2px rgba(255, 255, 255, 0.8);
+}
+
+.menu p {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 800;
+    color: #ddd;
+    text-align: left;  /* Alineación a la izquierda */
+    line-height: 1.2;  /* Ajustar el espacio entre líneas */
+}
+
+.menu button svg {
+    width: 18px;
+    height: 18px;
+}
+
+.menu button:hover {
+    background-color: #ddd;
+}

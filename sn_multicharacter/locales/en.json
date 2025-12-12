@@ -1,0 +1,31 @@
+{
+  "intro": {
+    "welcome": "Welcome, %s To",
+    "roleplay": "roleplay",
+    "enter_key": "ENTER",
+    "space_key": "SPACE",
+    "continue_msg": "Press %s or %s To Continue"
+  },
+  "charSelect": {
+    "last_played": "Last played:",
+    "never_played": "Never",
+
+    "delete_button": "DELETE",
+    "play_button": "PLAY",
+    "create_button": "CREATE",
+    "cancel_button": "CANCEL",
+
+    "confirm_delete": "Delete Character?",
+
+    "new_char": "New Character",
+    "create_character": "Create Character",
+    "welcom_new": "Welcome To Los Santos",
+    "firstname_question": "First Name",
+    "lastname_question": "Last Name",
+    "country_question": "Country Of Origin",
+    "gender_question": "Gender",
+    "male": "Male",
+    "female": "Female",
+    "birthdate_question": "Date Of Birth"
+  }
+}

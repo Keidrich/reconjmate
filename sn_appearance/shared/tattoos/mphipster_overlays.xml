@@ -1,0 +1,3158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<PedDecorationCollection>
+  <bRequiredForSync value="true" />
+  <presets>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Hair_000_a</nameHash>
+      <txdHash>M_Hipster_Hair_000_A</txdHash>
+      <txtHash>M_Hipster_Hair_000_A</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Hair_000_b</nameHash>
+      <txdHash>M_Hipster_Hair_000_B</txdHash>
+      <txtHash>M_Hipster_Hair_000_B</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Hair_000_c</nameHash>
+      <txdHash>M_Hipster_Hair_000_C</txdHash>
+      <txtHash>M_Hipster_Hair_000_C</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Hair_000_d</nameHash>
+      <txdHash>M_Hipster_Hair_000_D</txdHash>
+      <txtHash>M_Hipster_Hair_000_D</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Hair_000_e</nameHash>
+      <txdHash>M_Hipster_Hair_000_E</txdHash>
+      <txtHash>M_Hipster_Hair_000_E</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Hair_001_a</nameHash>
+      <txdHash>M_Hipster_Hair_001_A</txdHash>
+      <txtHash>M_Hipster_Hair_001_A</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Hair_001_b</nameHash>
+      <txdHash>M_Hipster_Hair_001_B</txdHash>
+      <txtHash>M_Hipster_Hair_001_B</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Hair_001_c</nameHash>
+      <txdHash>M_Hipster_Hair_001_C</txdHash>
+      <txtHash>M_Hipster_Hair_001_C</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Hair_001_d</nameHash>
+      <txdHash>M_Hipster_Hair_001_D</txdHash>
+      <txtHash>M_Hipster_Hair_001_D</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Hair_001_e</nameHash>
+      <txdHash>M_Hipster_Hair_001_E</txdHash>
+      <txtHash>M_Hipster_Hair_001_E</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<!-- Female Hair -->
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Hair_000_a</nameHash>
+      <txdHash>F_Hipster_Hair_000_A</txdHash>
+      <txtHash>F_Hipster_Hair_000_A</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Hair_000_b</nameHash>
+      <txdHash>F_Hipster_Hair_000_B</txdHash>
+      <txtHash>F_Hipster_Hair_000_B</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Hair_000_c</nameHash>
+      <txdHash>F_Hipster_Hair_000_C</txdHash>
+      <txtHash>F_Hipster_Hair_000_C</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Hair_000_d</nameHash>
+      <txdHash>F_Hipster_Hair_000_D</txdHash>
+      <txtHash>F_Hipster_Hair_000_D</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Hair_000_e</nameHash>
+      <txdHash>F_Hipster_Hair_000_E</txdHash>
+      <txtHash>F_Hipster_Hair_000_E</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+<!-- Male Tats -->	
+	<Item>
+      <uvPos x="0.230000" y="0.700000" />
+      <scale x="0.150000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_000</nameHash>
+      <txdHash>MP_Hip_Tat_000</txdHash>
+      <txtHash>MP_Hip_Tat_000</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.700000" y="0.750000" />
+      <scale x="0.120000" y="0.120000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_001</nameHash>
+      <txdHash>MP_Hip_Tat_001</txdHash>
+      <txtHash>MP_Hip_Tat_001</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.820000" y="0.620000" />
+      <scale x="0.090000" y="0.070000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_002</nameHash>
+      <txdHash>MP_Hip_Tat_002</txdHash>
+      <txtHash>MP_Hip_Tat_002</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.310000" y="0.520000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_003</nameHash>
+      <txdHash>MP_Hip_Tat_003</txdHash>
+      <txtHash>MP_Hip_Tat_003</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.130000" y="0.480000" />
+      <scale x="0.070000" y="0.120000" />
+      <rotation value="-15.500000" />
+      <nameHash>FM_Hip_M_Tat_004</nameHash>
+      <txdHash>MP_Hip_Tat_004</txdHash>
+      <txtHash>MP_Hip_Tat_004</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.770000" y="0.350000" />
+      <scale x="-0.120000" y="0.120000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_005</nameHash>
+      <txdHash>MP_Hip_Tat_005</txdHash>
+      <txtHash>MP_Hip_Tat_005</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.460000" y="0.340000" />
+      <scale x="0.300000" y="0.160000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_006</nameHash>
+      <txdHash>MP_Hip_Tat_006</txdHash>
+      <txtHash>MP_Hip_Tat_006</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.470000" y="0.250000" />
+      <scale x="0.070000" y="0.080000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_007</nameHash>
+      <txdHash>MP_Hip_Tat_007</txdHash>
+      <txtHash>MP_Hip_Tat_007</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.900000" />
+      <scale x="0.050000" y="0.070000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_008</nameHash>
+      <txdHash>MP_Hip_Tat_008</txdHash>
+      <txtHash>MP_Hip_Tat_008</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.250000" y="0.400000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_009</nameHash>
+      <txdHash>MP_Hip_Tat_009</txdHash>
+      <txtHash>MP_Hip_Tat_009</txtHash>
+      <zone>ZONE_LEFT_LEG</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.560000" y="0.260000" />
+      <scale x="0.050000" y="0.050000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_010</nameHash>
+      <txdHash>MP_Hip_Tat_010</txdHash>
+      <txtHash>MP_Hip_Tat_010</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.226000" y="0.770000" />
+      <scale x="0.050000" y="0.050000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_011</nameHash>
+      <txdHash>MP_Hip_Tat_011</txdHash>
+      <txtHash>MP_Hip_Tat_011</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.226000" y="0.700000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_012</nameHash>
+      <txdHash>MP_Hip_Tat_012</txdHash>
+      <txtHash>MP_Hip_Tat_012</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.725000" y="0.600000" />
+      <scale x="0.150000" y="0.150000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_013</nameHash>
+      <txdHash>MP_Hip_Tat_013</txdHash>
+      <txtHash>MP_Hip_Tat_013</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.200000" y="0.520000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_014</nameHash>
+      <txdHash>MP_Hip_Tat_014</txdHash>
+      <txtHash>MP_Hip_Tat_014</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="-0.120000" y="0.750000" />
+      <scale x="0.080000" y="0.080000" />
+      <rotation value="90.000000" />
+      <nameHash>FM_Hip_M_Tat_015</nameHash>
+      <txdHash>MP_Hip_Tat_015</txdHash>
+      <txtHash>MP_Hip_Tat_015</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.800000" y="0.500000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_016</nameHash>
+      <txdHash>MP_Hip_Tat_016</txdHash>
+      <txtHash>MP_Hip_Tat_016</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="-0.250000" y="0.540000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="180.000000" />
+      <nameHash>FM_Hip_M_Tat_017</nameHash>
+      <txdHash>MP_Hip_Tat_017</txdHash>
+      <txtHash>MP_Hip_Tat_017</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.000000" y="0.370000" />
+      <scale x="0.050000" y="0.034000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_018</nameHash>
+      <txdHash>MP_Hip_Tat_018</txdHash>
+      <txtHash>MP_Hip_Tat_018</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.200000" y="0.350000" />
+      <scale x="0.170000" y="0.150000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_019</nameHash>
+      <txdHash>MP_Hip_Tat_019</txdHash>
+      <txtHash>MP_Hip_Tat_019</txtHash>
+      <zone>ZONE_LEFT_LEG</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.775000" y="0.625000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_020</nameHash>
+      <txdHash>MP_Hip_Tat_020</txdHash>
+      <txtHash>MP_Hip_Tat_020</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.240000" y="0.320000" />
+      <scale x="0.080000" y="0.100000" />
+      <rotation value="42.120000" />
+      <nameHash>FM_Hip_M_Tat_021</nameHash>
+      <txdHash>MP_Hip_Tat_021</txdHash>
+      <txtHash>MP_Hip_Tat_021</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.440000" y="0.550000" />
+      <scale x="0.060000" y="0.060000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_022</nameHash>
+      <txdHash>MP_Hip_Tat_022</txdHash>
+      <txtHash>MP_Hip_Tat_022</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.520000" y="0.250000" />
+      <scale x="0.050000" y="0.050000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_023</nameHash>
+      <txdHash>MP_Hip_Tat_023</txdHash>
+      <txtHash>MP_Hip_Tat_023</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.320000" y="0.650000" />
+      <scale x="0.070000" y="0.070000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_024</nameHash>
+      <txdHash>MP_Hip_Tat_024</txdHash>
+      <txtHash>MP_Hip_Tat_024</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.170000" y="0.650000" />
+      <scale x="0.120000" y="0.120000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_025</nameHash>
+      <txdHash>MP_Hip_Tat_025</txdHash>
+      <txtHash>MP_Hip_Tat_025</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.870000" />
+      <scale x="0.050000" y="0.050000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_026</nameHash>
+      <txdHash>MP_Hip_Tat_026</txdHash>
+      <txtHash>MP_Hip_Tat_026</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.000000" y="0.400000" />
+      <scale x="0.080000" y="0.080000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_027</nameHash>
+      <txdHash>MP_Hip_Tat_027</txdHash>
+      <txtHash>MP_Hip_Tat_027</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.250000" y="0.500000" />
+      <scale x="0.080000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_028</nameHash>
+      <txdHash>MP_Hip_Tat_028</txdHash>
+      <txtHash>MP_Hip_Tat_028</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="-0.100000" y="0.240000" />
+      <scale x="0.080000" y="0.080000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_029</nameHash>
+      <txdHash>MP_Hip_Tat_029</txdHash>
+      <txtHash>MP_Hip_Tat_029</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.220000" y="0.200000" />
+      <scale x="0.080000" y="0.080000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_030</nameHash>
+      <txdHash>MP_Hip_Tat_030</txdHash>
+      <txtHash>MP_Hip_Tat_030</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.220000" y="0.700000" />
+      <scale x="0.080000" y="0.080000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_031</nameHash>
+      <txdHash>MP_Hip_Tat_031</txdHash>
+      <txtHash>MP_Hip_Tat_031</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.300000" y="0.650000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_032</nameHash>
+      <txdHash>MP_Hip_Tat_032</txdHash>
+      <txtHash>MP_Hip_Tat_032</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.735000" y="0.550000" />
+      <scale x="0.140000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_033</nameHash>
+      <txdHash>MP_Hip_Tat_033</txdHash>
+      <txtHash>MP_Hip_Tat_033</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.450000" y="0.250000" />
+      <scale x="0.050000" y="0.050000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_034</nameHash>
+      <txdHash>MP_Hip_Tat_034</txdHash>
+      <txtHash>MP_Hip_Tat_034</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.900000" y="0.250000" />
+      <scale x="0.120000" y="0.120000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_035</nameHash>
+      <txdHash>MP_Hip_Tat_035</txdHash>
+      <txtHash>MP_Hip_Tat_035</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.850000" />
+      <scale x="0.070000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_036</nameHash>
+      <txdHash>MP_Hip_Tat_036</txdHash>
+      <txtHash>MP_Hip_Tat_036</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.900000" />
+      <scale x="0.070000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_037</nameHash>
+      <txdHash>MP_Hip_Tat_037</txdHash>
+      <txtHash>MP_Hip_Tat_037</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.300000" />
+      <scale x="0.070000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_038</nameHash>
+      <txdHash>MP_Hip_Tat_038</txdHash>
+      <txtHash>MP_Hip_Tat_038</txtHash>
+      <zone>ZONE_RIGHT_LEG</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.530000" y="0.600000" />
+      <scale x="0.300000" y="0.300000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_039</nameHash>
+      <txdHash>MP_Hip_Tat_039</txdHash>
+      <txtHash>MP_Hip_Tat_039</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.230000" y="0.400000" />
+      <scale x="0.070000" y="0.070000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_040</nameHash>
+      <txdHash>MP_Hip_Tat_040</txdHash>
+      <txtHash>MP_Hip_Tat_040</txtHash>
+      <zone>ZONE_LEFT_LEG</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.100000" y="0.250000" />
+      <scale x="0.070000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_041</nameHash>
+      <txdHash>MP_Hip_Tat_041</txdHash>
+      <txtHash>MP_Hip_Tat_041</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.750000" y="0.350000" />
+      <scale x="0.150000" y="0.150000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_042</nameHash>
+      <txdHash>MP_Hip_Tat_042</txdHash>
+      <txtHash>MP_Hip_Tat_042</txtHash>
+      <zone>ZONE_RIGHT_LEG</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.527000" y="0.900000" />
+      <scale x="0.050000" y="0.050000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_043</nameHash>
+      <txdHash>MP_Hip_Tat_043</txdHash>
+      <txtHash>MP_Hip_Tat_043</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.527000" y="0.900000" />
+      <scale x="0.050000" y="0.050000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_044</nameHash>
+      <txdHash>MP_Hip_Tat_044</txdHash>
+      <txtHash>MP_Hip_Tat_044</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.527000" y="0.550000" />
+      <scale x="0.170000" y="0.250000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_045</nameHash>
+      <txdHash>MP_Hip_Tat_045</txdHash>
+      <txtHash>MP_Hip_Tat_045</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.227000" y="0.740000" />
+      <scale x="0.070000" y="0.070000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_046</nameHash>
+      <txdHash>MP_Hip_Tat_046</txdHash>
+      <txtHash>MP_Hip_Tat_046</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="-0.173000" y="0.610000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_047</nameHash>
+      <txdHash>MP_Hip_Tat_047</txdHash>
+      <txtHash>MP_Hip_Tat_047</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.430000" y="0.260000" />
+      <scale x="0.050000" y="0.050000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tat_048</nameHash>
+      <txdHash>MP_Hip_Tat_048</txdHash>
+      <txtHash>MP_Hip_Tat_048</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<!-- Female Tattoos -->	
+	<Item>
+      <uvPos x="0.230000" y="0.700000" />
+      <scale x="0.150000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_000</nameHash>
+      <txdHash>MP_Hip_Tat_000</txdHash>
+      <txtHash>MP_Hip_Tat_000</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.750000" y="0.750000" />
+      <scale x="0.120000" y="0.120000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_001</nameHash>
+      <txdHash>MP_Hip_Tat_001</txdHash>
+      <txtHash>MP_Hip_Tat_001</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.820000" y="0.620000" />
+      <scale x="0.090000" y="0.070000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_002</nameHash>
+      <txdHash>MP_Hip_Tat_002</txdHash>
+      <txtHash>MP_Hip_Tat_002</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.310000" y="0.520000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_003</nameHash>
+      <txdHash>MP_Hip_Tat_003</txdHash>
+      <txtHash>MP_Hip_Tat_003</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.230000" y="0.400000" />
+      <scale x="0.070000" y="0.120000" />
+      <rotation value="-15.500000" />
+      <nameHash>FM_Hip_F_Tat_004</nameHash>
+      <txdHash>MP_Hip_Tat_004</txdHash>
+      <txtHash>MP_Hip_Tat_004</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.770000" y="0.350000" />
+      <scale x="-0.120000" y="0.120000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_005</nameHash>
+      <txdHash>MP_Hip_Tat_005</txdHash>
+      <txtHash>MP_Hip_Tat_005</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.460000" y="0.450000" />
+      <scale x="0.300000" y="0.160000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_006</nameHash>
+      <txdHash>MP_Hip_Tat_006</txdHash>
+      <txtHash>MP_Hip_Tat_006</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.400000" y="0.220000" />
+      <scale x="0.070000" y="0.080000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_007</nameHash>
+      <txdHash>MP_Hip_Tat_007</txdHash>
+      <txtHash>MP_Hip_Tat_007</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.900000" />
+      <scale x="0.050000" y="0.070000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_008</nameHash>
+      <txdHash>MP_Hip_Tat_008</txdHash>
+      <txtHash>MP_Hip_Tat_008</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.250000" y="0.400000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_009</nameHash>
+      <txdHash>MP_Hip_Tat_009</txdHash>
+      <txtHash>MP_Hip_Tat_009</txtHash>
+      <zone>ZONE_LEFT_LEG</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.560000" y="0.220000" />
+      <scale x="0.050000" y="0.050000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_010</nameHash>
+      <txdHash>MP_Hip_Tat_010</txdHash>
+      <txtHash>MP_Hip_Tat_010</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.235000" y="0.790000" />
+      <scale x="0.050000" y="0.050000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_011</nameHash>
+      <txdHash>MP_Hip_Tat_011</txdHash>
+      <txtHash>MP_Hip_Tat_011</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.235000" y="0.770000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_012</nameHash>
+      <txdHash>MP_Hip_Tat_012</txdHash>
+      <txtHash>MP_Hip_Tat_012</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.740000" y="0.600000" />
+      <scale x="0.150000" y="0.150000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_013</nameHash>
+      <txdHash>MP_Hip_Tat_013</txdHash>
+      <txtHash>MP_Hip_Tat_013</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.200000" y="0.520000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_014</nameHash>
+      <txdHash>MP_Hip_Tat_014</txdHash>
+      <txtHash>MP_Hip_Tat_014</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="-0.120000" y="0.720000" />
+      <scale x="0.080000" y="0.080000" />
+      <rotation value="90.000000" />
+      <nameHash>FM_Hip_F_Tat_015</nameHash>
+      <txdHash>MP_Hip_Tat_015</txdHash>
+      <txtHash>MP_Hip_Tat_015</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.800000" y="0.460000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_016</nameHash>
+      <txdHash>MP_Hip_Tat_016</txdHash>
+      <txtHash>MP_Hip_Tat_016</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="-0.250000" y="0.540000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="180.000000" />
+      <nameHash>FM_Hip_F_Tat_017</nameHash>
+      <txdHash>MP_Hip_Tat_017</txdHash>
+      <txtHash>MP_Hip_Tat_017</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.000000" y="0.300000" />
+      <scale x="0.050000" y="0.034000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_018</nameHash>
+      <txdHash>MP_Hip_Tat_018</txdHash>
+      <txtHash>MP_Hip_Tat_018</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.200000" y="0.350000" />
+      <scale x="0.170000" y="0.150000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_019</nameHash>
+      <txdHash>MP_Hip_Tat_019</txdHash>
+      <txtHash>MP_Hip_Tat_019</txtHash>
+      <zone>ZONE_LEFT_LEG</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.775000" y="0.625000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_020</nameHash>
+      <txdHash>MP_Hip_Tat_020</txdHash>
+      <txtHash>MP_Hip_Tat_020</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.240000" y="0.320000" />
+      <scale x="0.080000" y="0.100000" />
+      <rotation value="42.120000" />
+      <nameHash>FM_Hip_F_Tat_021</nameHash>
+      <txdHash>MP_Hip_Tat_021</txdHash>
+      <txtHash>MP_Hip_Tat_021</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.540000" y="0.550000" />
+      <scale x="0.060000" y="0.060000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_022</nameHash>
+      <txdHash>MP_Hip_Tat_022</txdHash>
+      <txtHash>MP_Hip_Tat_022</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.600000" y="0.220000" />
+      <scale x="0.050000" y="0.050000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_023</nameHash>
+      <txdHash>MP_Hip_Tat_023</txdHash>
+      <txtHash>MP_Hip_Tat_023</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.320000" y="0.720000" />
+      <scale x="0.070000" y="0.070000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_024</nameHash>
+      <txdHash>MP_Hip_Tat_024</txdHash>
+      <txtHash>MP_Hip_Tat_024</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.170000" y="0.720000" />
+      <scale x="0.120000" y="0.120000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_025</nameHash>
+      <txdHash>MP_Hip_Tat_025</txdHash>
+      <txtHash>MP_Hip_Tat_025</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.870000" />
+      <scale x="0.050000" y="0.050000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_026</nameHash>
+      <txdHash>MP_Hip_Tat_026</txdHash>
+      <txtHash>MP_Hip_Tat_026</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.000000" y="0.340000" />
+      <scale x="0.070000" y="0.070000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_027</nameHash>
+      <txdHash>MP_Hip_Tat_027</txdHash>
+      <txtHash>MP_Hip_Tat_027</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.250000" y="0.500000" />
+      <scale x="0.080000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_028</nameHash>
+      <txdHash>MP_Hip_Tat_028</txdHash>
+      <txtHash>MP_Hip_Tat_028</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="-0.120000" y="0.350000" />
+      <scale x="0.080000" y="0.050000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_029</nameHash>
+      <txdHash>MP_Hip_Tat_029</txdHash>
+      <txtHash>MP_Hip_Tat_029</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.220000" y="0.360000" />
+      <scale x="0.080000" y="0.080000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_030</nameHash>
+      <txdHash>MP_Hip_Tat_030</txdHash>
+      <txtHash>MP_Hip_Tat_030</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.220000" y="0.740000" />
+      <scale x="0.080000" y="0.080000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_031</nameHash>
+      <txdHash>MP_Hip_Tat_031</txdHash>
+      <txtHash>MP_Hip_Tat_031</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.300000" y="0.700000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_032</nameHash>
+      <txdHash>MP_Hip_Tat_032</txdHash>
+      <txtHash>MP_Hip_Tat_032</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.745000" y="0.550000" />
+      <scale x="0.140000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_033</nameHash>
+      <txdHash>MP_Hip_Tat_033</txdHash>
+      <txtHash>MP_Hip_Tat_033</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.400000" y="0.220000" />
+      <scale x="0.050000" y="0.050000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_034</nameHash>
+      <txdHash>MP_Hip_Tat_034</txdHash>
+      <txtHash>MP_Hip_Tat_034</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.900000" y="0.350000" />
+      <scale x="0.120000" y="0.120000" />
+      <rotation value="12.500000" />
+      <nameHash>FM_Hip_F_Tat_035</nameHash>
+      <txdHash>MP_Hip_Tat_035</txdHash>
+      <txtHash>MP_Hip_Tat_035</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.850000" />
+      <scale x="0.070000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_036</nameHash>
+      <txdHash>MP_Hip_Tat_036</txdHash>
+      <txtHash>MP_Hip_Tat_036</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.900000" />
+      <scale x="0.070000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_037</nameHash>
+      <txdHash>MP_Hip_Tat_037</txdHash>
+      <txtHash>MP_Hip_Tat_037</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.300000" />
+      <scale x="0.070000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_038</nameHash>
+      <txdHash>MP_Hip_Tat_038</txdHash>
+      <txtHash>MP_Hip_Tat_038</txtHash>
+      <zone>ZONE_RIGHT_LEG</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.530000" y="0.600000" />
+      <scale x="0.300000" y="0.300000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_039</nameHash>
+      <txdHash>MP_Hip_Tat_039</txdHash>
+      <txtHash>MP_Hip_Tat_039</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.230000" y="0.400000" />
+      <scale x="0.070000" y="0.070000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_040</nameHash>
+      <txdHash>MP_Hip_Tat_040</txdHash>
+      <txtHash>MP_Hip_Tat_040</txtHash>
+      <zone>ZONE_LEFT_LEG</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.100000" y="0.370000" />
+      <scale x="0.070000" y="0.070000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_041</nameHash>
+      <txdHash>MP_Hip_Tat_041</txdHash>
+      <txtHash>MP_Hip_Tat_041</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.750000" y="0.350000" />
+      <scale x="0.150000" y="0.150000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_042</nameHash>
+      <txdHash>MP_Hip_Tat_042</txdHash>
+      <txtHash>MP_Hip_Tat_042</txtHash>
+      <zone>ZONE_RIGHT_LEG</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.527000" y="0.900000" />
+      <scale x="0.050000" y="0.050000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_043</nameHash>
+      <txdHash>MP_Hip_Tat_043</txdHash>
+      <txtHash>MP_Hip_Tat_043</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.527000" y="0.900000" />
+      <scale x="0.050000" y="0.050000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_044</nameHash>
+      <txdHash>MP_Hip_Tat_044</txdHash>
+      <txtHash>MP_Hip_Tat_044</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.527000" y="0.550000" />
+      <scale x="0.170000" y="0.250000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_045</nameHash>
+      <txdHash>MP_Hip_Tat_045</txdHash>
+      <txtHash>MP_Hip_Tat_045</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.227000" y="0.740000" />
+      <scale x="0.070000" y="0.070000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_046</nameHash>
+      <txdHash>MP_Hip_Tat_046</txdHash>
+      <txtHash>MP_Hip_Tat_046</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="-0.173000" y="0.610000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_047</nameHash>
+      <txdHash>MP_Hip_Tat_047</txdHash>
+      <txtHash>MP_Hip_Tat_047</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.400000" y="0.220000" />
+      <scale x="0.050000" y="0.050000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tat_048</nameHash>
+      <txdHash>MP_Hip_Tat_048</txdHash>
+      <txtHash>MP_Hip_Tat_048</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<!-- Male Tshirts -->
+	<Item>
+      <uvPos x="0.738000" y="0.590000" />
+      <scale x="0.300000" y="0.300000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tshirt_000</nameHash>
+      <txdHash>MP_Hip_Tshirt_011</txdHash>
+      <txtHash>MP_Hip_Tshirt_011</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.590000" />
+      <scale x="0.200000" y="0.180000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tshirt_001</nameHash>
+      <txdHash>MP_Hip_Tshirt_012</txdHash>
+      <txtHash>MP_Hip_Tshirt_012</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.600000" />
+      <scale x="0.150000" y="0.150000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tshirt_002</nameHash>
+      <txdHash>MP_Hip_Tshirt_013</txdHash>
+      <txtHash>MP_Hip_Tshirt_013</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.540000" />
+      <scale x="0.210000" y="0.210000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tshirt_003</nameHash>
+      <txdHash>MP_Hip_Tshirt_014</txdHash>
+      <txtHash>MP_Hip_Tshirt_014</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.640000" />
+      <scale x="0.160000" y="0.160000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tshirt_004</nameHash>
+      <txdHash>MP_Hip_Tshirt_015</txdHash>
+      <txtHash>MP_Hip_Tshirt_015</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.590000" />
+      <scale x="0.200000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tshirt_005</nameHash>
+      <txdHash>MP_Hip_Tshirt_016</txdHash>
+      <txtHash>MP_Hip_Tshirt_016</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.550000" />
+      <scale x="0.260000" y="0.260000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tshirt_006</nameHash>
+      <txdHash>MP_Hip_Tshirt_017</txdHash>
+      <txtHash>MP_Hip_Tshirt_017</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.620000" />
+      <scale x="0.180000" y="0.180000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tshirt_007</nameHash>
+      <txdHash>MP_Hip_Tshirt_018</txdHash>
+      <txtHash>MP_Hip_Tshirt_018</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.580000" />
+      <scale x="0.180000" y="0.180000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tshirt_008</nameHash>
+      <txdHash>MP_Hip_Tshirt_009</txdHash>
+      <txtHash>MP_Hip_Tshirt_009</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.580000" />
+      <scale x="0.180000" y="0.180000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tshirt_009</nameHash>
+      <txdHash>MP_Hip_Tshirt_003</txdHash>
+      <txtHash>MP_Hip_Tshirt_003</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.600000" />
+      <scale x="0.180000" y="0.180000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tshirt_010</nameHash>
+      <txdHash>MP_Hip_Tshirt_022</txdHash>
+      <txtHash>MP_Hip_Tshirt_022</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.620000" />
+      <scale x="0.180000" y="0.180000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tshirt_011</nameHash>
+      <txdHash>MP_Hip_Tshirt_006</txdHash>
+      <txtHash>MP_Hip_Tshirt_006</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.560000" />
+      <scale x="0.180000" y="0.180000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tshirt_012</nameHash>
+      <txdHash>MP_Hip_Tshirt_001</txdHash>
+      <txtHash>MP_Hip_Tshirt_001</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.560000" />
+      <scale x="0.180000" y="0.180000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tshirt_013</nameHash>
+      <txdHash>MP_Hip_Tshirt_000</txdHash>
+      <txtHash>MP_Hip_Tshirt_000</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.570000" />
+      <scale x="0.250000" y="0.250000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tshirt_014</nameHash>
+      <txdHash>MP_Hip_Tshirt_008</txdHash>
+      <txtHash>MP_Hip_Tshirt_008</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.570000" />
+      <scale x="0.200000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tshirt_015</nameHash>
+      <txdHash>MP_Hip_Tshirt_007</txdHash>
+      <txtHash>MP_Hip_Tshirt_007</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.630000" />
+      <scale x="0.200000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tshirt_016</nameHash>
+      <txdHash>MP_Hip_Tshirt_010</txdHash>
+      <txtHash>MP_Hip_Tshirt_010</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.600000" />
+      <scale x="0.200000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tshirt_017</nameHash>
+      <txdHash>MP_Hip_Tshirt_005</txdHash>
+      <txtHash>MP_Hip_Tshirt_005</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.600000" />
+      <scale x="0.300000" y="0.260000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tshirt_018</nameHash>
+      <txdHash>MP_Hip_Tshirt_004</txdHash>
+      <txtHash>MP_Hip_Tshirt_004</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.600000" />
+      <scale x="0.170000" y="0.170000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tshirt_019</nameHash>
+      <txdHash>MP_Hip_Tshirt_020</txdHash>
+      <txtHash>MP_Hip_Tshirt_020</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.800000" y="0.500000" />
+      <scale x="0.270000" y="0.270000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tshirt_020</nameHash>
+      <txdHash>MP_Hip_Tshirt_021</txdHash>
+      <txtHash>MP_Hip_Tshirt_021</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.630000" />
+      <scale x="0.180000" y="0.180000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tshirt_021</nameHash>
+      <txdHash>MP_Hip_Tshirt_019</txdHash>
+      <txtHash>MP_Hip_Tshirt_019</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.600000" />
+      <scale x="0.180000" y="0.180000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Tshirt_022</nameHash>
+      <txdHash>MP_Hip_Tshirt_002</txdHash>
+      <txtHash>MP_Hip_Tshirt_002</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<!-- Female Tshirts -->
+	<Item>
+      <uvPos x="0.710000" y="0.560000" />
+      <scale x="0.300000" y="0.300000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tshirt_000</nameHash>
+      <txdHash>MP_Hip_Tshirt_011</txdHash>
+      <txtHash>MP_Hip_Tshirt_011</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.714000" y="0.590000" />
+      <scale x="0.200000" y="0.180000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tshirt_001</nameHash>
+      <txdHash>MP_Hip_Tshirt_012</txdHash>
+      <txtHash>MP_Hip_Tshirt_012</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.710000" y="0.600000" />
+      <scale x="0.150000" y="0.150000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tshirt_002</nameHash>
+      <txdHash>MP_Hip_Tshirt_013</txdHash>
+      <txtHash>MP_Hip_Tshirt_013</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.714000" y="0.540000" />
+      <scale x="0.220000" y="0.220000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tshirt_003</nameHash>
+      <txdHash>MP_Hip_Tshirt_014</txdHash>
+      <txtHash>MP_Hip_Tshirt_014</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.714000" y="0.660000" />
+      <scale x="0.160000" y="0.160000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tshirt_004</nameHash>
+      <txdHash>MP_Hip_Tshirt_015</txdHash>
+      <txtHash>MP_Hip_Tshirt_015</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.714000" y="0.590000" />
+      <scale x="0.200000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tshirt_005</nameHash>
+      <txdHash>MP_Hip_Tshirt_016</txdHash>
+      <txtHash>MP_Hip_Tshirt_016</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.714000" y="0.570000" />
+      <scale x="0.260000" y="0.280000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tshirt_006</nameHash>
+      <txdHash>MP_Hip_Tshirt_017</txdHash>
+      <txtHash>MP_Hip_Tshirt_017</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.714000" y="0.620000" />
+      <scale x="0.180000" y="0.180000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tshirt_007</nameHash>
+      <txdHash>MP_Hip_Tshirt_018</txdHash>
+      <txtHash>MP_Hip_Tshirt_018</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.714000" y="0.580000" />
+      <scale x="0.180000" y="0.180000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tshirt_008</nameHash>
+      <txdHash>MP_Hip_Tshirt_009</txdHash>
+      <txtHash>MP_Hip_Tshirt_009</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.714000" y="0.580000" />
+      <scale x="0.180000" y="0.180000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tshirt_009</nameHash>
+      <txdHash>MP_Hip_Tshirt_003</txdHash>
+      <txtHash>MP_Hip_Tshirt_003</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.714000" y="0.600000" />
+      <scale x="0.180000" y="0.180000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tshirt_010</nameHash>
+      <txdHash>MP_Hip_Tshirt_022</txdHash>
+      <txtHash>MP_Hip_Tshirt_022</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.714000" y="0.620000" />
+      <scale x="0.180000" y="0.180000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tshirt_011</nameHash>
+      <txdHash>MP_Hip_Tshirt_006</txdHash>
+      <txtHash>MP_Hip_Tshirt_006</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.714000" y="0.560000" />
+      <scale x="0.180000" y="0.180000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tshirt_012</nameHash>
+      <txdHash>MP_Hip_Tshirt_001</txdHash>
+      <txtHash>MP_Hip_Tshirt_001</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.714000" y="0.560000" />
+      <scale x="0.180000" y="0.180000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tshirt_013</nameHash>
+      <txdHash>MP_Hip_Tshirt_000</txdHash>
+      <txtHash>MP_Hip_Tshirt_000</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.714000" y="0.570000" />
+      <scale x="0.250000" y="0.250000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tshirt_014</nameHash>
+      <txdHash>MP_Hip_Tshirt_008</txdHash>
+      <txtHash>MP_Hip_Tshirt_008</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.714000" y="0.570000" />
+      <scale x="0.200000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tshirt_015</nameHash>
+      <txdHash>MP_Hip_Tshirt_007</txdHash>
+      <txtHash>MP_Hip_Tshirt_007</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.714000" y="0.630000" />
+      <scale x="0.200000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tshirt_016</nameHash>
+      <txdHash>MP_Hip_Tshirt_010</txdHash>
+      <txtHash>MP_Hip_Tshirt_010</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.714000" y="0.600000" />
+      <scale x="0.200000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tshirt_017</nameHash>
+      <txdHash>MP_Hip_Tshirt_005</txdHash>
+      <txtHash>MP_Hip_Tshirt_005</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.714000" y="0.600000" />
+      <scale x="0.300000" y="0.260000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tshirt_018</nameHash>
+      <txdHash>MP_Hip_Tshirt_004</txdHash>
+      <txtHash>MP_Hip_Tshirt_004</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.714000" y="0.600000" />
+      <scale x="0.170000" y="0.170000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tshirt_019</nameHash>
+      <txdHash>MP_Hip_Tshirt_020</txdHash>
+      <txtHash>MP_Hip_Tshirt_020</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.780000" y="0.500000" />
+      <scale x="0.270000" y="0.270000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tshirt_020</nameHash>
+      <txdHash>MP_Hip_Tshirt_021</txdHash>
+      <txtHash>MP_Hip_Tshirt_021</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.714000" y="0.630000" />
+      <scale x="0.180000" y="0.180000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tshirt_021</nameHash>
+      <txdHash>MP_Hip_Tshirt_019</txdHash>
+      <txtHash>MP_Hip_Tshirt_019</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.714000" y="0.600000" />
+      <scale x="0.180000" y="0.180000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Tshirt_022</nameHash>
+      <txdHash>MP_Hip_Tshirt_002</txdHash>
+      <txtHash>MP_Hip_Tshirt_002</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<!-- Retro Brands -->
+	<!-- Male -->
+	<Item>
+      <uvPos x="0.738000" y="0.550000" />
+      <scale x="0.250000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Retro_000</nameHash>
+      <txdHash>MP_Hip_OBrands_000</txdHash>
+      <txtHash>MP_Hip_OBrands_000</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.590000" />
+      <scale x="0.170000" y="0.170000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Retro_001</nameHash>
+      <txdHash>MP_Hip_OBrands_001</txdHash>
+      <txtHash>MP_Hip_OBrands_001</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.650000" />
+      <scale x="0.200000" y="0.150000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Retro_002</nameHash>
+      <txdHash>MP_Hip_OBrands_002</txdHash>
+      <txtHash>MP_Hip_OBrands_002</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.650000" />
+      <scale x="0.150000" y="0.150000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Retro_003</nameHash>
+      <txdHash>MP_Hip_OBrands_003</txdHash>
+      <txtHash>MP_Hip_OBrands_003</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.650000" />
+      <scale x="0.150000" y="0.170000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Retro_004</nameHash>
+      <txdHash>MP_Hip_OBrands_004</txdHash>
+      <txtHash>MP_Hip_OBrands_004</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.650000" />
+      <scale x="0.150000" y="0.170000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Retro_005</nameHash>
+      <txdHash>MP_Hip_OBrands_005</txdHash>
+      <txtHash>MP_Hip_OBrands_005</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.750000" y="0.610000" />
+      <scale x="0.150000" y="0.170000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Retro_006</nameHash>
+      <txdHash>MP_Hip_OBrands_006</txdHash>
+      <txtHash>MP_Hip_OBrands_006</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.850000" y="0.520000" />
+      <scale x="0.250000" y="0.300000" />
+      <rotation value="-90.000000" />
+      <nameHash>FM_Hip_M_Retro_007</nameHash>
+      <txdHash>MP_Hip_OBrands_007</txdHash>
+      <txtHash>MP_Hip_OBrands_007</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.620000" />
+      <scale x="0.200000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Retro_008</nameHash>
+      <txdHash>MP_Hip_OBrands_008</txdHash>
+      <txtHash>MP_Hip_OBrands_008</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.620000" />
+      <scale x="0.150000" y="0.150000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Retro_009</nameHash>
+      <txdHash>MP_Hip_OBrands_009</txdHash>
+      <txtHash>MP_Hip_OBrands_009</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.620000" />
+      <scale x="0.200000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Retro_010</nameHash>
+      <txdHash>MP_Hip_OBrands_010</txdHash>
+      <txtHash>MP_Hip_OBrands_010</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.620000" />
+      <scale x="0.200000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Retro_011</nameHash>
+      <txdHash>MP_Hip_OBrands_011</txdHash>
+      <txtHash>MP_Hip_OBrands_011</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.610000" />
+      <scale x="0.170000" y="0.170000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Retro_012</nameHash>
+      <txdHash>MP_Hip_OBrands_012</txdHash>
+      <txtHash>MP_Hip_OBrands_012</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.610000" />
+      <scale x="0.150000" y="0.150000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_M_Retro_013</nameHash>
+      <txdHash>MP_Hip_OBrands_013</txdHash>
+      <txtHash>MP_Hip_OBrands_013</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<!-- Female -->
+	<Item>
+      <uvPos x="0.718000" y="0.550000" />
+      <scale x="0.250000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Retro_000</nameHash>
+      <txdHash>MP_Hip_OBrands_000</txdHash>
+      <txtHash>MP_Hip_OBrands_000</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.718000" y="0.620000" />
+      <scale x="0.170000" y="0.170000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Retro_001</nameHash>
+      <txdHash>MP_Hip_OBrands_001</txdHash>
+      <txtHash>MP_Hip_OBrands_001</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.718000" y="0.680000" />
+      <scale x="0.200000" y="0.150000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Retro_002</nameHash>
+      <txdHash>MP_Hip_OBrands_002</txdHash>
+      <txtHash>MP_Hip_OBrands_002</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.718000" y="0.650000" />
+      <scale x="0.150000" y="0.150000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Retro_003</nameHash>
+      <txdHash>MP_Hip_OBrands_003</txdHash>
+      <txtHash>MP_Hip_OBrands_003</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.718000" y="0.650000" />
+      <scale x="0.150000" y="0.170000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Retro_004</nameHash>
+      <txdHash>MP_Hip_OBrands_004</txdHash>
+      <txtHash>MP_Hip_OBrands_004</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.718000" y="0.650000" />
+      <scale x="0.150000" y="0.170000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Retro_005</nameHash>
+      <txdHash>MP_Hip_OBrands_005</txdHash>
+      <txtHash>MP_Hip_OBrands_005</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.730000" y="0.610000" />
+      <scale x="0.150000" y="0.170000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Retro_006</nameHash>
+      <txdHash>MP_Hip_OBrands_006</txdHash>
+      <txtHash>MP_Hip_OBrands_006</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.850000" y="0.520000" />
+      <scale x="0.250000" y="0.300000" />
+      <rotation value="-90.000000" />
+      <nameHash>FM_Hip_F_Retro_007</nameHash>
+      <txdHash>MP_Hip_OBrands_007</txdHash>
+      <txtHash>MP_Hip_OBrands_007</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.718000" y="0.650000" />
+      <scale x="0.200000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Retro_008</nameHash>
+      <txdHash>MP_Hip_OBrands_008</txdHash>
+      <txtHash>MP_Hip_OBrands_008</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.718000" y="0.650000" />
+      <scale x="0.150000" y="0.150000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Retro_009</nameHash>
+      <txdHash>MP_Hip_OBrands_009</txdHash>
+      <txtHash>MP_Hip_OBrands_009</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.718000" y="0.650000" />
+      <scale x="0.200000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Retro_010</nameHash>
+      <txdHash>MP_Hip_OBrands_010</txdHash>
+      <txtHash>MP_Hip_OBrands_010</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.718000" y="0.650000" />
+      <scale x="0.200000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Retro_011</nameHash>
+      <txdHash>MP_Hip_OBrands_011</txdHash>
+      <txtHash>MP_Hip_OBrands_011</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.718000" y="0.630000" />
+      <scale x="0.170000" y="0.170000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Retro_012</nameHash>
+      <txdHash>MP_Hip_OBrands_012</txdHash>
+      <txtHash>MP_Hip_OBrands_012</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.718000" y="0.610000" />
+      <scale x="0.150000" y="0.150000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Hip_F_Retro_013</nameHash>
+      <txdHash>MP_Hip_OBrands_013</txdHash>
+      <txtHash>MP_Hip_OBrands_013</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<!-- Additonal Hair Overlays -->
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_F_Hair_017_a</nameHash>
+      <txdHash>F_Beach_Hair_001_A</txdHash>
+      <txtHash>F_Beach_Hair_001_A</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_F_Hair_017_b</nameHash>
+      <txdHash>F_Beach_Hair_001_B</txdHash>
+      <txtHash>F_Beach_Hair_001_B</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_F_Hair_017_c</nameHash>
+      <txdHash>F_Beach_Hair_001_C</txdHash>
+      <txtHash>F_Beach_Hair_001_C</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_F_Hair_017_d</nameHash>
+      <txdHash>F_Beach_Hair_001_D</txdHash>
+      <txtHash>F_Beach_Hair_001_D</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_F_Hair_017_e</nameHash>
+      <txdHash>F_Beach_Hair_001_E</txdHash>
+      <txtHash>F_Beach_Hair_001_E</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_F_Hair_020_a</nameHash>
+      <txdHash>F_Business_Hair_001_A</txdHash>
+      <txtHash>F_Business_Hair_001_A</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_F_Hair_020_b</nameHash>
+      <txdHash>F_Business_Hair_001_B</txdHash>
+      <txtHash>F_Business_Hair_001_B</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_F_Hair_020_c</nameHash>
+      <txdHash>F_Business_Hair_001_C</txdHash>
+      <txtHash>F_Business_Hair_001_C</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_F_Hair_020_d</nameHash>
+      <txdHash>F_Business_Hair_001_D</txdHash>
+      <txtHash>F_Business_Hair_001_D</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_F_Hair_020_e</nameHash>
+      <txdHash>F_Business_Hair_001_E</txdHash>
+      <txtHash>F_Business_Hair_001_E</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Disc_M_Hair_001_a</nameHash>
+      <txdHash>M_Disc_Hair_001_A</txdHash>
+      <txtHash>M_Disc_Hair_001_A</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Disc_M_Hair_001_b</nameHash>
+      <txdHash>M_Disc_Hair_001_B</txdHash>
+      <txtHash>M_Disc_Hair_001_B</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Disc_M_Hair_001_c</nameHash>
+      <txdHash>M_Disc_Hair_001_C</txdHash>
+      <txtHash>M_Disc_Hair_001_C</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Disc_M_Hair_001_d</nameHash>
+      <txdHash>M_Disc_Hair_001_D</txdHash>
+      <txtHash>M_Disc_Hair_001_D</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.500000" />
+      <scale x="0.600000" y="0.500000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Disc_M_Hair_001_e</nameHash>
+      <txdHash>M_Disc_Hair_001_E</txdHash>
+      <txtHash>M_Disc_Hair_001_E</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<!-- Rstar Male Tshirts -->
+	<Item>
+      <uvPos x="0.738000" y="0.580000" />
+      <scale x="0.180000" y="0.180000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Rstar_M_Tshirt_000</nameHash>
+      <txdHash>mp_Rstar_tshirt_000</txdHash>
+      <txtHash>mp_Rstar_tshirt_000</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.580000" />
+      <scale x="0.180000" y="0.180000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Rstar_M_Tshirt_001</nameHash>
+      <txdHash>mp_Rstar_tshirt_001</txdHash>
+      <txtHash>mp_Rstar_tshirt_001</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.738000" y="0.600000" />
+      <scale x="0.140000" y="0.140000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Rstar_M_Tshirt_002</nameHash>
+      <txdHash>mp_Rstar_tshirt_002</txdHash>
+      <txtHash>mp_Rstar_tshirt_002</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<!-- Rstar Female Tshirts -->
+	<Item>
+      <uvPos x="0.720000" y="0.580000" />
+      <scale x="0.180000" y="0.180000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Rstar_F_Tshirt_000</nameHash>
+      <txdHash>mp_Rstar_tshirt_000</txdHash>
+      <txtHash>mp_Rstar_tshirt_000</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.720000" y="0.580000" />
+      <scale x="0.180000" y="0.180000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Rstar_F_Tshirt_001</nameHash>
+      <txdHash>mp_Rstar_tshirt_001</txdHash>
+      <txtHash>mp_Rstar_tshirt_001</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.720000" y="0.620000" />
+      <scale x="0.120000" y="0.120000" />
+      <rotation value="0.000000" />
+      <nameHash>FM_Rstar_F_Tshirt_002</nameHash>
+      <txdHash>mp_Rstar_tshirt_002</txdHash>
+      <txtHash>mp_Rstar_tshirt_002</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_BADGE</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+  </presets>
+  <nameHash>mpHipster_overlays</nameHash>
+  <medalLocations content="vector2_array">
+    0.140000	0.070000	
+    0.370000	0.070000	
+    0.600000	0.070000	
+    0.835000	0.070000	
+    0.140000	0.150000	
+    0.370000	0.150000	
+    0.600000	0.150000	
+    0.835000	0.150000	
+    0.140000	0.230000	
+    0.370000	0.230000	
+    0.600000	0.230000	
+    0.835000	0.230000	
+    0.100000	0.700000	
+    0.300000	0.700000	
+    0.500000	0.700000	
+    0.700000	0.700000	
+  </medalLocations>
+  <medalScale x="0.240000" y="0.100000" />
+</PedDecorationCollection>

@@ -1,0 +1,147 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&display=swap');
+
+:root {
+  --color-default: #ffffff;
+  --color-hover: #2d5ad4;
+}
+
+body {
+  visibility: hidden;
+  user-select: none;
+  white-space: nowrap;
+  margin: 0;
+  overflow: hidden;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Eye */
+#eye {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+#eye i {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 0.80vw; /* was 0.94vw */
+  color: var(--color-default);
+  opacity: 0;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+/* Idle/Active states */
+#eye.no-target #eyeSvg {
+  opacity: 1;
+  transform: translate(-50%, -50%);
+}
+#eye.no-target #eyeIcon {
+  opacity: 0;
+  transform: translate(-50%, -50%);
+}
+#eye.on-target #eyeSvg {
+  opacity: 0;
+  transform: translate(-50%, -50%);
+}
+#eye.on-target #eyeIcon {
+  opacity: 1;
+  transform: translate(-50%, -50%);
+}
+
+/* Options wrapper */
+#options-wrapper {
+  position: absolute;
+  top: 50%;
+  left: calc(50% + 1.56vw); /* 75% of 2.083vw */
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  gap: 0.56vh; /* 75% of 0.74vh */
+}
+
+/* Option container */
+.option-container {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 0.28vh;
+  padding-right: 0.62vw;
+  padding-bottom: 0.35vh;
+  padding-left: 0.86vw;
+  cursor: pointer;
+  width: 7.43vw; /* 75% of 9.9vw */
+  height: 1.81vh; /* 75% of 2.41vh */
+  gap: 0.02vw;
+
+  background: rgba(138, 138, 138, 0.363);
+  border: 0.078vw solid rgba(138, 138, 138, 0.6);
+  border-radius: 0.117vw;
+  transition: all 0.25s ease;
+}
+
+/* Text */
+.option-label {
+  font-family: "Oswald", sans-serif;
+  font-weight: 600;
+  font-size: 0.68vw; /* 75% of 0.9vw */
+  color: #e0e0e0;
+  text-transform: uppercase;
+  letter-spacing: 0.015vw;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: color 0.25s ease, text-shadow 0.25s ease;
+}
+
+/* Icon */
+.option-icon {
+  font-size: 0.68vw;
+  margin-right: 0.23vw;
+  color: #e0e0e0;
+  transition: color 0.25s ease, text-shadow 0.25s ease, transform 0.25s ease;
+}
+
+/* Hover */
+.option-container:hover {
+  width: 8.01vw; /* 75% of 10.68vw */
+  background: rgba(138, 138, 138, 0.747);
+  border-color: rgba(0, 153, 255, 0.4);
+  box-shadow: 0 0 0.39vw rgba(0, 153, 255, 0.35);
+  transform: translateX(0.12vw);
+}
+
+.option-container:hover .option-icon {
+  color: #0099ff;
+  text-shadow: 0 0 0.23vw rgba(0, 153, 255, 0.5);
+  transform: scale(1.05);
+}
+
+/* Dot indicator */
+.option-container::before {
+  content: "";
+  position: absolute;
+  left: -0.78vw;
+  top: 50%;
+  width: 0.39vw;
+  height: 0.39vw;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.8);
+  opacity: 0;
+  transform: translateY(-50%) scale(0.5);
+  transition: all 0.25s ease;
+}
+
+.option-container:hover::before {
+  opacity: 1;
+  transform: translateY(-50%) scale(1);
+}
+
+/* Eye image */
+#eye-image {
+  width: 2.34vw;
+  height: 3.05vh;
+}

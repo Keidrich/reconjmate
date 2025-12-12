@@ -1,0 +1,189 @@
+{
+    "or": "SAU",
+    "you_have_logged_out": "V-ați deconectat de la contul dvs.",
+    "required": "Vă rugăm să completați acest câmp",
+    "header": {
+        "title": "Titlu",
+        "artist": "Artist",
+        "playlist": "Listă de redare",
+        "edit_profile": "Editează profilul",
+        "logout": "Deconectare"
+    },
+    "profile": {
+        "title": "Gestionează contul",
+        "username": "Nume de utilizator nou",
+        "username_placeholder": "Actualizează numele de utilizator",
+        "password": "Parolă nouă",
+        "password_placeholder": "Introduceți parola",
+        "avatar": "URL avatar",
+        "avatar_placeholder": "Introduceți URL-ul avatarului dvs.",
+        "delete_account": "Șterge contul",
+        "update_account": "Actualizează contul"
+    },
+    "playlist": {
+        "empty": "Nu există melodii în lista de redare",
+        "not_selected": "Nicio melodie selectată",
+        "deleted_songs": "Melodiile au fost șterse cu succes",
+        "cleared": "Lista de redare a fost golită cu succes",
+        "no_more_songs": "Nu mai sunt melodii de redat",
+        "song_already_playing": "Melodia se redă deja",
+        "song_not_exist": "Melodia nu există",
+        "search": "Caută…",
+        "select_playlist": "Mai întâi, selectați o listă de redare. Puteți crea o listă de redare făcând clic dreapta pe partea stângă",
+        "already_exist": "Ați primit o listă de redare de la {{senderName}} dar o aveți deja. Deci nu o adăugăm la listele dvs. de redare. Numele listei: {{playlistName}}",
+        "received": "Ați primit o listă de redare de la {{senderName}}. Numele listei: {{playlistName}}",
+        "dialog": {
+            "created": "Lista de redare a fost creată cu succes",
+            "name": "Nume",
+            "description": "Descriere",
+            "image_url": "URL imagine",
+            "create": "Creează o listă de redare",
+            "edit": "Editează detaliile"
+        },
+        "context": {
+            "edit": "Editează detaliile",
+            "delete": "Șterge lista de redare",
+            "create": "Creează lista de redare",
+            "share": "Împărtășește lista de redare cu un jucător",
+            "actions": "Acțiuni",
+            "danger": "Zona de pericol"
+        },
+        "confirm": {
+            "delete_all": {
+                "title": "Sigur doriți să ștergeți toate melodiile?",
+                "content": "Această acțiune nu poate fi anulată"
+            }
+        },
+        "no_songs": "Nu există melodii disponibile",
+        "ready_to_play": "Gata de redare",
+        "song": "Melodie",
+        "songs": "Melodii",
+        "selected": "Selectat",
+        "loading": "Se încarcă lista de redare...",
+        "no_results": "Nu există rezultate",
+        "no_song_match": "Nicio melodie nu corespunde căutării dvs.",
+        "add_some_songs": "Adăugați câteva melodii pentru a începe"
+    },
+    "edit": {
+        "clear": "Șterge totul",
+        "delete": "Șterge melodiile selectate",
+        "cancel": "Anulează"
+    },
+    "search_track": {
+        "content": "Puteți adăuga o melodie la lista de redare introducând un nume de track sau puteți trece aici prin spotify, youtube",
+        "title": "Adaugă o melodie la lista de redare",
+        "subtitle": "Caută și descoperă muzică nouă",
+        "placeholder": "Numele track-ului sau URL (suportă liste de redare și albume)",
+        "invalid_url": "URL invalid",
+        "add_all": "Adaugă totul la lista de redare"
+    },
+    "general": {
+        "play": "Redă",
+        "unknown": "Necunoscut",
+        "something_went_wrong": "Ceva a mers prost",
+        "ui_disabled": "În acest moment nu puteți deschide radioul deoarece este folosit de alt jucător.",
+        "edit_enabled": "Modul de editare este activat. Acum puteți sorta lista de redare și melodiile prin tragere",
+        "cancel": "Anulează",
+        "done": "Gata",
+        "delete.confirm": "Vă rugăm să faceți clic din nou pe șterge pentru a confirma.",
+        "currently_playing": "Se redă acum",
+        "account_sharing_disabled": "Nu puteți accesa playerul audio deoarece serverul a dezactivat partajarea contului."
+    },
+    "shared": {
+        "title": "Jucători din apropiere",
+        "no_players": "Nu s-a găsit nimeni pentru a împărtăși lista de redare",
+        "success": "Lista de redare a fost împărtășită cu succes"
+    },
+    "boombox": {
+        "target": {
+            "open": "Deschide",
+            "destroy": "Distruge boombox",
+            "pickup": "Ridică boombox"
+        },
+        "drop": {
+            "text": "Apăsați [H] pentru a lăsa boombox-ul"
+        }
+    },
+    "dj": {
+        "open": {
+            "menu": "Apăsați [E] pentru a deschide meniul DJ"
+        },
+        "target": {
+            "open": "Deschide interfața"
+        }
+    },
+    "radio": {
+        "command": "Deschide radio-ul mașinii"
+    },
+    "modal": {
+        "confirm": "Confirmă",
+        "cancel": "Anulează"
+    },
+    "settings": {
+        "title": "Setări",
+        "subtitle": "Personalizează-ți experiența audio",
+        "minimal_hud": {
+            "title": "HUD minimal",
+            "description": "Când îl activați. Puteți gestiona melodiile din lista dvs. de redare cu scurtăturile chiar și când închideți meniul. Pentru a învăța scurtăturile, mutați mouse-ul la butoanele de redare, înainte și înapoi.",
+            "position": {
+                "title": "Poziția HUD minimal",
+                "top_left": "Sus stânga",
+                "top_left_description": "HUD-ul minimal va fi plasat în colțul din stânga sus al ecranului dvs.",
+                "top_right": "Sus dreapta",
+                "top_right_description": "HUD-ul minimal va fi plasat în colțul din dreapta sus al ecranului dvs.",
+                "bottom_left": "Jos stânga",
+                "bottom_left_description": "HUD-ul minimal va fi plasat în colțul din stânga jos al ecranului dvs.",
+                "bottom_right": "Jos dreapta",
+                "bottom_right_description": "HUD-ul minimal va fi plasat în colțul din dreapta jos al ecranului dvs."
+            }
+        }
+    },
+    "keyboard": {
+        "shortcut": {
+            "toggle": "Redă/Pauză",
+            "volume": "Volum +/-",
+            "forward": "Anterior/Următor"
+        }
+    },
+    "login": {
+        "title": "Bine ați revenit",
+        "subtitle": "Conectare",
+        "username": "Nume de utilizator",
+        "password": "Parolă",
+        "username_placeholder": "Introduceți numele de utilizator",
+        "password_placeholder": "Introduceți parola",
+        "sign_in": "Conectare",
+        "sign_in_loading": "Se conectează...",
+        "need_to_create_account": "Trebuie să creați un cont?",
+        "sign_up": "Înregistrare",
+        "login_successful": "Conectare reușită",
+        "invalid_username_or_password": "Nume de utilizator sau parolă invalidă",
+        "this_user_credentials_has_been_modified": "Credențialele acestui utilizator au fost modificate. Vă rugăm să vă conectați din nou.",
+        "select_account": "Selectați contul dvs.",
+        "select_account_subtitle": "Alegeți dintre conturile salvate sau conectați-vă manual",
+        "search_accounts": "Căutați conturi...",
+        "no_accounts_found": "Nu au fost găsite conturi",
+        "try_different_search": "Încercați un termen de căutare diferit",
+        "manual_login": "Conectare manuală",
+        "no_saved_accounts": "Nu au fost găsite conturi salvate",
+        "back_to_accounts": "Înapoi la conturi"
+    },
+    "register": {
+        "title": "Alăturați-vă Player-ului Audio",
+        "subtitle": "Creați-vă contul",
+        "firstname": "Prenume",
+        "lastname": "Nume",
+        "firstname_placeholder": "Introduceți prenumele",
+        "lastname_placeholder": "Introduceți numele",
+        "username": "Nume de utilizator",
+        "username_placeholder": "Alegeți un nume de utilizator unic",
+        "password": "Parolă",
+        "password_placeholder": "Creați o parolă puternică",
+        "sign_up_loading": "Se creează contul...",
+        "already_have_account": "Aveți deja un cont?",
+        "sign_in": "Conectare",
+        "sign_up": "Înregistrare",
+        "registration_successful": "Înregistrare reușită",
+        "registration_failed": "Înregistrarea a eșuat"
+    }
+}

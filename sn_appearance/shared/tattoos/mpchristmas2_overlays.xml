@@ -1,0 +1,928 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<PedDecorationCollection>
+  <bRequiredForSync value="true" />
+  <presets>
+	<Item>
+      <uvPos x="-0.250000" y="0.500000" />
+      <scale x="0.200000" y="0.150000" />
+      <rotation value="-8.000000" />
+      <nameHash>MP_Xmas2_M_Tat_000</nameHash>
+      <txdHash>MP_Xm2_Tat_M_000</txdHash>
+      <txtHash>MP_Xm2_Tat_M_000</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.270000" y="0.400000" />
+      <scale x="0.200000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_M_Tat_001</nameHash>
+      <txdHash>MP_Xm2_Tat_M_001</txdHash>
+      <txtHash>MP_Xm2_Tat_M_001</txtHash>
+      <zone>ZONE_LEFT_LEG</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.270000" y="0.400000" />
+      <scale x="0.200000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_M_Tat_002</nameHash>
+      <txdHash>MP_Xm2_Tat_M_002</txdHash>
+      <txtHash>MP_Xm2_Tat_M_002</txtHash>
+      <zone>ZONE_LEFT_LEG</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.580000" y="0.770000" />
+      <scale x="0.200000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_M_Tat_003</nameHash>
+      <txdHash>MP_Xm2_Tat_M_003</txdHash>
+      <txtHash>MP_Xm2_Tat_M_003</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.580000" y="0.770000" />
+      <scale x="0.200000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_M_Tat_004</nameHash>
+      <txdHash>MP_Xm2_Tat_M_004</txdHash>
+      <txtHash>MP_Xm2_Tat_M_004</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.235000" y="0.500000" />
+      <scale x="0.280000" y="0.300000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_M_Tat_005</nameHash>
+      <txdHash>MP_Xm2_Tat_M_005</txdHash>
+      <txtHash>MP_Xm2_Tat_M_005</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.235000" y="0.500000" />
+      <scale x="0.280000" y="0.300000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_M_Tat_006</nameHash>
+      <txdHash>MP_Xm2_Tat_M_006</txdHash>
+      <txtHash>MP_Xm2_Tat_M_006</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.835000" y="0.400000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_M_Tat_007</nameHash>
+      <txdHash>MP_Xm2_Tat_M_007</txdHash>
+      <txtHash>MP_Xm2_Tat_M_007</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.150000" y="0.480000" />
+      <scale x="0.150000" y="0.140000" />
+      <rotation value="3.200000" />
+      <nameHash>MP_Xmas2_M_Tat_008</nameHash>
+      <txdHash>MP_Xm2_Tat_M_008</txdHash>
+      <txtHash>MP_Xm2_Tat_M_008</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.830000" y="0.620000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_M_Tat_009</nameHash>
+      <txdHash>MP_Xm2_Tat_M_009</txdHash>
+      <txtHash>MP_Xm2_Tat_M_009</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.830000" y="0.480000" />
+      <scale x="0.140000" y="0.140000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_M_Tat_010</nameHash>
+      <txdHash>MP_Xm2_Tat_M_010</txdHash>
+      <txtHash>MP_Xm2_Tat_M_010</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="1.225000" y="0.680000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_M_Tat_011</nameHash>
+      <txdHash>MP_Xm2_Tat_M_011</txdHash>
+      <txtHash>MP_Xm2_Tat_M_011</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.850000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_M_Tat_012</nameHash>
+      <txdHash>MP_Xm2_Tat_M_012</txdHash>
+      <txtHash>MP_Xm2_Tat_M_012</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.250000" />
+      <scale x="0.200000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_M_Tat_013</nameHash>
+      <txdHash>MP_Xm2_Tat_M_013</txdHash>
+      <txtHash>MP_Xm2_Tat_M_013</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.330000" />
+      <scale x="0.200000" y="0.180000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_M_Tat_014</nameHash>
+      <txdHash>MP_Xm2_Tat_M_014</txdHash>
+      <txtHash>MP_Xm2_Tat_M_014</txtHash>
+      <zone>ZONE_RIGHT_LEG</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.225000" y="0.630000" />
+      <scale x="0.200000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_M_Tat_015</nameHash>
+      <txdHash>MP_Xm2_Tat_M_015</txdHash>
+      <txtHash>MP_Xm2_Tat_M_015</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.625000" y="0.620000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_M_Tat_016</nameHash>
+      <txdHash>MP_Xm2_Tat_M_016</txdHash>
+      <txtHash>MP_Xm2_Tat_M_016</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.625000" y="0.620000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_M_Tat_017</nameHash>
+      <txdHash>MP_Xm2_Tat_M_017</txdHash>
+      <txtHash>MP_Xm2_Tat_M_017</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.725000" y="0.620000" />
+      <scale x="0.150000" y="0.150000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_M_Tat_018</nameHash>
+      <txdHash>MP_Xm2_Tat_M_018</txdHash>
+      <txtHash>MP_Xm2_Tat_M_018</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.725000" y="0.620000" />
+      <scale x="0.150000" y="0.150000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_M_Tat_019</nameHash>
+      <txdHash>MP_Xm2_Tat_M_019</txdHash>
+      <txtHash>MP_Xm2_Tat_M_019</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.425000" y="0.280000" />
+      <scale x="0.080000" y="0.070000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_M_Tat_020</nameHash>
+      <txdHash>MP_Xm2_Tat_M_020</txdHash>
+      <txtHash>MP_Xm2_Tat_M_020</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.425000" y="0.280000" />
+      <scale x="0.080000" y="0.070000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_M_Tat_021</nameHash>
+      <txdHash>MP_Xm2_Tat_M_021</txdHash>
+      <txtHash>MP_Xm2_Tat_M_021</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.700000" y="0.480000" />
+      <scale x="0.150000" y="0.150000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_M_Tat_022</nameHash>
+      <txdHash>MP_Xm2_Tat_M_022</txdHash>
+      <txtHash>MP_Xm2_Tat_M_022</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.700000" y="0.480000" />
+      <scale x="0.150000" y="0.150000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_M_Tat_023</nameHash>
+      <txdHash>MP_Xm2_Tat_M_023</txdHash>
+      <txtHash>MP_Xm2_Tat_M_023</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.200000" y="0.380000" />
+      <scale x="0.150000" y="0.130000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_M_Tat_024</nameHash>
+      <txdHash>MP_Xm2_Tat_M_024</txdHash>
+      <txtHash>MP_Xm2_Tat_M_024</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.200000" y="0.380000" />
+      <scale x="0.150000" y="0.130000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_M_Tat_025</nameHash>
+      <txdHash>MP_Xm2_Tat_M_025</txdHash>
+      <txtHash>MP_Xm2_Tat_M_025</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="-0.450000" y="0.270000" />
+      <scale x="0.070000" y="0.070000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_M_Tat_026</nameHash>
+      <txdHash>MP_Xm2_Tat_M_026</txdHash>
+      <txtHash>MP_Xm2_Tat_M_026</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="-0.450000" y="0.270000" />
+      <scale x="0.070000" y="0.070000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_M_Tat_027</nameHash>
+      <txdHash>MP_Xm2_Tat_M_027</txdHash>
+      <txtHash>MP_Xm2_Tat_M_027</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="-0.150000" y="0.280000" />
+      <scale x="-0.150000" y="0.150000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_M_Tat_028</nameHash>
+      <txdHash>MP_Xm2_Tat_M_028</txdHash>
+      <txtHash>MP_Xm2_Tat_M_028</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="-0.220000" y="0.340000" />
+      <scale x="-0.130000" y="0.130000" />
+      <rotation value="-20.520000" />
+      <nameHash>MP_Xmas2_M_Tat_029</nameHash>
+      <txdHash>MP_Xm2_Tat_M_029</txdHash>
+      <txtHash>MP_Xm2_Tat_M_029</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_MALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<!-- Female Tattoos -->	
+	<Item>
+      <uvPos x="-0.250000" y="0.420000" />
+      <scale x="0.200000" y="0.150000" />
+      <rotation value="-8.000000" />
+      <nameHash>MP_Xmas2_F_Tat_000</nameHash>
+      <txdHash>MP_Xm2_Tat_M_000</txdHash>
+      <txtHash>MP_Xm2_Tat_M_000</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.220000" y="0.380000" />
+      <scale x="0.200000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_F_Tat_001</nameHash>
+      <txdHash>MP_Xm2_Tat_M_001</txdHash>
+      <txtHash>MP_Xm2_Tat_M_001</txtHash>
+      <zone>ZONE_LEFT_LEG</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.220000" y="0.380000" />
+      <scale x="0.200000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_F_Tat_002</nameHash>
+      <txdHash>MP_Xm2_Tat_M_002</txdHash>
+      <txtHash>MP_Xm2_Tat_M_002</txtHash>
+      <zone>ZONE_LEFT_LEG</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.480000" y="0.770000" />
+      <scale x="0.200000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_F_Tat_003</nameHash>
+      <txdHash>MP_Xm2_Tat_M_003</txdHash>
+      <txtHash>MP_Xm2_Tat_M_003</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.480000" y="0.770000" />
+      <scale x="0.200000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_F_Tat_004</nameHash>
+      <txdHash>MP_Xm2_Tat_M_004</txdHash>
+      <txtHash>MP_Xm2_Tat_M_004</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.235000" y="0.580000" />
+      <scale x="0.280000" y="0.250000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_F_Tat_005</nameHash>
+      <txdHash>MP_Xm2_Tat_M_005</txdHash>
+      <txtHash>MP_Xm2_Tat_M_005</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.235000" y="0.580000" />
+      <scale x="0.280000" y="0.250000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_F_Tat_006</nameHash>
+      <txdHash>MP_Xm2_Tat_M_006</txdHash>
+      <txtHash>MP_Xm2_Tat_M_006</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.835000" y="0.400000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_F_Tat_007</nameHash>
+      <txdHash>MP_Xm2_Tat_M_007</txdHash>
+      <txtHash>MP_Xm2_Tat_M_007</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.200000" y="0.420000" />
+      <scale x="0.150000" y="0.140000" />
+      <rotation value="3.200000" />
+      <nameHash>MP_Xmas2_F_Tat_008</nameHash>
+      <txdHash>MP_Xm2_Tat_M_008</txdHash>
+      <txtHash>MP_Xm2_Tat_M_008</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.830000" y="0.620000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_F_Tat_009</nameHash>
+      <txdHash>MP_Xm2_Tat_M_009</txdHash>
+      <txtHash>MP_Xm2_Tat_M_009</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.830000" y="0.410000" />
+      <scale x="0.140000" y="0.140000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_F_Tat_010</nameHash>
+      <txdHash>MP_Xm2_Tat_M_010</txdHash>
+      <txtHash>MP_Xm2_Tat_M_010</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="1.235000" y="0.730000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_F_Tat_011</nameHash>
+      <txdHash>MP_Xm2_Tat_M_011</txdHash>
+      <txtHash>MP_Xm2_Tat_M_011</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.850000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_F_Tat_012</nameHash>
+      <txdHash>MP_Xm2_Tat_M_012</txdHash>
+      <txtHash>MP_Xm2_Tat_M_012</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.500000" y="0.400000" />
+      <scale x="0.200000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_F_Tat_013</nameHash>
+      <txdHash>MP_Xm2_Tat_M_013</txdHash>
+      <txtHash>MP_Xm2_Tat_M_013</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.800000" y="0.310000" />
+      <scale x="0.200000" y="0.180000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_F_Tat_014</nameHash>
+      <txdHash>MP_Xm2_Tat_M_014</txdHash>
+      <txtHash>MP_Xm2_Tat_M_014</txtHash>
+      <zone>ZONE_RIGHT_LEG</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.225000" y="0.650000" />
+      <scale x="0.200000" y="0.200000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_F_Tat_015</nameHash>
+      <txdHash>MP_Xm2_Tat_M_015</txdHash>
+      <txtHash>MP_Xm2_Tat_M_015</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.650000" y="0.640000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_F_Tat_016</nameHash>
+      <txdHash>MP_Xm2_Tat_M_016</txdHash>
+      <txtHash>MP_Xm2_Tat_M_016</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.650000" y="0.640000" />
+      <scale x="0.100000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_F_Tat_017</nameHash>
+      <txdHash>MP_Xm2_Tat_M_017</txdHash>
+      <txtHash>MP_Xm2_Tat_M_017</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.740000" y="0.620000" />
+      <scale x="0.170000" y="0.150000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_F_Tat_018</nameHash>
+      <txdHash>MP_Xm2_Tat_M_018</txdHash>
+      <txtHash>MP_Xm2_Tat_M_018</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.740000" y="0.620000" />
+      <scale x="0.170000" y="0.150000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_F_Tat_019</nameHash>
+      <txdHash>MP_Xm2_Tat_M_019</txdHash>
+      <txtHash>MP_Xm2_Tat_M_019</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.425000" y="0.240000" />
+      <scale x="0.080000" y="0.070000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_F_Tat_020</nameHash>
+      <txdHash>MP_Xm2_Tat_M_020</txdHash>
+      <txtHash>MP_Xm2_Tat_M_020</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.425000" y="0.240000" />
+      <scale x="0.080000" y="0.070000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_F_Tat_021</nameHash>
+      <txdHash>MP_Xm2_Tat_M_021</txdHash>
+      <txtHash>MP_Xm2_Tat_M_021</txtHash>
+      <zone>ZONE_LEFT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.700000" y="0.480000" />
+      <scale x="0.150000" y="0.150000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_F_Tat_022</nameHash>
+      <txdHash>MP_Xm2_Tat_M_022</txdHash>
+      <txtHash>MP_Xm2_Tat_M_022</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.700000" y="0.480000" />
+      <scale x="0.150000" y="0.150000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_F_Tat_023</nameHash>
+      <txdHash>MP_Xm2_Tat_M_023</txdHash>
+      <txtHash>MP_Xm2_Tat_M_023</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.200000" y="0.380000" />
+      <scale x="0.150000" y="0.130000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_F_Tat_024</nameHash>
+      <txdHash>MP_Xm2_Tat_M_024</txdHash>
+      <txtHash>MP_Xm2_Tat_M_024</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="0.200000" y="0.380000" />
+      <scale x="0.150000" y="0.130000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_F_Tat_025</nameHash>
+      <txdHash>MP_Xm2_Tat_M_025</txdHash>
+      <txtHash>MP_Xm2_Tat_M_025</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="-0.450000" y="0.240000" />
+      <scale x="0.070000" y="0.070000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_F_Tat_026</nameHash>
+      <txdHash>MP_Xm2_Tat_M_026</txdHash>
+      <txtHash>MP_Xm2_Tat_M_026</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="-0.450000" y="0.240000" />
+      <scale x="0.070000" y="0.070000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_F_Tat_027</nameHash>
+      <txdHash>MP_Xm2_Tat_M_027</txdHash>
+      <txtHash>MP_Xm2_Tat_M_027</txtHash>
+      <zone>ZONE_RIGHT_ARM</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="-0.150000" y="0.350000" />
+      <scale x="-0.150000" y="0.100000" />
+      <rotation value="0.000000" />
+      <nameHash>MP_Xmas2_F_Tat_028</nameHash>
+      <txdHash>MP_Xm2_Tat_M_028</txdHash>
+      <txtHash>MP_Xm2_Tat_M_028</txtHash>
+      <zone>ZONE_TORSO</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+	<Item>
+      <uvPos x="-0.220000" y="0.340000" />
+      <scale x="-0.130000" y="0.130000" />
+      <rotation value="-20.520000" />
+      <nameHash>MP_Xmas2_F_Tat_029</nameHash>
+      <txdHash>MP_Xm2_Tat_M_029</txdHash>
+      <txtHash>MP_Xm2_Tat_M_029</txtHash>
+      <zone>ZONE_HEAD</zone>
+      <type>TYPE_TATTOO</type>
+      <faction>FM</faction>
+      <garment>All</garment>
+      <gender>GENDER_FEMALE</gender>
+      <award />
+      <awardLevel />
+    </Item>
+  </presets>  
+  <nameHash>mpChristmas2_overlays</nameHash>
+  <medalLocations content="vector2_array">
+    0.140000	0.070000	
+    0.370000	0.070000	
+    0.600000	0.070000	
+    0.835000	0.070000	
+    0.140000	0.150000	
+    0.370000	0.150000	
+    0.600000	0.150000	
+    0.835000	0.150000	
+    0.140000	0.230000	
+    0.370000	0.230000	
+    0.600000	0.230000	
+    0.835000	0.230000	
+    0.100000	0.700000	
+    0.300000	0.700000	
+    0.500000	0.700000	
+    0.700000	0.700000	
+  </medalLocations>
+  <medalScale x="0.240000" y="0.100000" />
+</PedDecorationCollection>

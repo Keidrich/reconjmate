@@ -1,0 +1,23 @@
+{
+    "no_keys": "You don't have keys!",
+    "interact": "Interact",
+    "shutter_on_cooldown": "Not so fast, wait a bit between Opening/Closing.",
+    "using_remote_keys": "Opening Remotely",
+    "no_battery_Title": "No Batteries!",
+    "no_battery_Desc": "It looks like your remote's batteries are dead.",
+    "cant_open_inside_Title": "Action Impossible!",
+    "cant_open_inside_Desc": "You can't open with the keys from inside. Go to the keypad.",
+    "searching_keys": "Checking keys",
+    "opening_shop": "Opening Business",
+    "closing_shop": "Closing Business",
+    "door_too_far": "You are too far from the door.",
+    "open_shop_label": "Open Business",
+    "close_shop_label": "Close Business",
+    "keypad_title": "Keypad",
+    "keypad_global": "Global Control",
+    "keypad_openall": "Close all Shutters",
+    "keypad_closeall": "Open all Shutters",
+    "keypad_open_shutter": "Open",
+    "keypad_close_shutter": "Close",
+    "lockpick": "LockPick Shutter"
+}
